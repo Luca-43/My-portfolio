@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luca creatives | Portfolio</title>
+    
+    <!-- Professional Branding & SEO -->
+    <meta name="description" content="Luca Juma - Creative Developer & Scriptwriter. Portfolio featuring web apps, comics, and scripts.">
+    <meta property="og:title" content="Luca creatives | Portfolio">
+    <meta property="og:image" content="portfolio.png"> <!-- Image shown when sharing the link -->
+    <link rel="icon" type="image/png" href="favicon.png"> <!-- Browser tab icon -->
+    
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+   <nav id="navbar">
+    <div class="menu-toggle">☰</div>
+    
+    <!-- This button is now independent of the brand-group -->
+    <button id="theme-btn" class="theme-toggle top-left-toggle" aria-label="Toggle Dark Mode">☀️</button>
+    
+    <div class="brand-group" style="display: flex; align-items: center;">
+        <h1 class="logo">Luca creatives</h1>
+    </div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#comics">Comics</a>
+    </div>
+</nav>
+
+<section id="home" class="min-h-screen">
+    <div class="hero-content">
+        
+        <!-- Wrap both in hero-content to control stacking order -->
+        <div class="hero-text animate-fade-in">
+            <span class="overline">I CREATE. I CODE. I WRITE.</span>
+            <h2 class="text-4xl">
+                Hi, I'm <span class="text-green">Luca Juma.</span><br>
+                <span class="sub-title">I craft modern web experiences and engaging scripts.</span>
+            </h2>
+            <p id="typing-text" class="text-gray max-w-xl" style="min-height: 80px;"></p>
+            
+            <!-- This is the "Download CV" part -->
+            <a href="Luca Juma CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-large mt-2">
+                VIEW / DOWNLOAD CV →
+            </a>
+        </div>
+
+        <!-- This is the "Skills" part that will move to the bottom on mobile -->
+        <div class="hero-skills animate-fade-in" style="animation-delay: 0.3s;">
+            <ul>
+                <li><span class="icon">⟨ ⟩</span> JavaScript</li>
+                <li><span class="icon">⚛</span> React</li>
+                <li><span class="icon">{ }</span> HTML</li>
+                <li><span class="icon">#</span> CSS</li>
+                <li><span class="icon">⎇</span> Git</li>
+                <li><span class="icon">✎</span> Graphic designing</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+    <section id="about" class="bg-darker">
+        <div class="container animate-fade-in">
+            <h2 class="section-title text-green">About Me</h2>
+            <p class="text-gray text-center max-w-3xl mx-auto leading-relaxed">
+                I am a dedicated developer with a love for technology and creativity. I enjoy solving problems and building applications that make life easier and more enjoyable.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container animate-fade-in">
+            <h2 class="section-title text-green">Skills</h2>
+            <div class="grid grid-cols-4 max-w-4xl mx-auto">
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">React</div>
+                <div class="skill-card">HTML</div>
+                <div class="skill-card">CSS</div>
+                <div class="skill-card">Git</div>
+                <div class="skill-card">Graphic designing</div>
+            </div>
+        </div>
+    </section>
+
+   <section id="projects" class="bg-darker">
+        <div class="container animate-fade-in">
+            <h2 class="section-title text-green">Projects</h2>
+            
+            <!-- Slider Container -->
+            <div class="projects-slider">
+                <div class="projects-track">
+                    
+                    <!-- ========================================= -->
+                    <!-- SET 1: ORIGINAL CARDS -->
+                    <!-- ========================================= -->
+                    
+                    <div class="card">
+                        <div class="project-img-wrapper video-container">
+                            <img src="K-films.png" alt="K-FILMS Preview" class="project-img">
+                            <video src="kfilms preview.mov" class="project-video" muted loop playsinline></video>
+                        </div>
+                        <div class="card-content">
+                            <h3>K-FILMS</h3>
+                            <p class="text-gray">A movie platform featuring exclusively Kenyan content.</p>
+                            <div class="project-links">
+                                <a href="YOUR_LIVE_LINK_HERE" target="_blank" rel="noopener" class="btn-small">Live View</a>
+                                <a href="YOUR_GITHUB_LINK_HERE" target="_blank" rel="noopener" class="btn-small">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="project-img-wrapper">
+                            <img src="web page.png" alt="Project 2 Preview" class="project-img">
+                        </div>
+                        <div class="card-content">
+                            <h3>E-Commerce App</h3>
+                            <p class="text-gray">A full-stack store built with React and Node.</p>
+                            <div class="project-links">
+                                <a href="YOUR_LIVE_LINK_HERE" target="_blank" rel="noopener" class="btn-small">Live View</a>
+                                <a href="YOUR_GITHUB_LINK_HERE" target="_blank" rel="noopener" class="btn-small">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="project-img-wrapper">
+                            <img src="portfolio.png" alt="Project 3 Preview" class="project-img">
+                        </div>
+                        <div class="card-content">
+                            <h3>Portfolio</h3>
+                            <p class="text-gray">Personal portfolio showing my projects and comics.</p>
+                            <div class="project-links">
+                                <a href="YOUR_LIVE_LINK_HERE" target="_blank" rel="noopener" class="btn-small">Live View</a>
+                                <a href="YOUR_GITHUB_LINK_HERE" target="_blank" rel="noopener" class="btn-small">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ========================================= -->
+                    <!-- SET 2: DUPLICATED CARDS FOR SEAMLESS LOOP -->
+                    <!-- ========================================= -->
+                    
+                    <div class="card">
+                        <div class="project-img-wrapper video-container">
+                            <img src="K-films.png" alt="K-FILMS Preview" class="project-img">
+                            <video src="kfilms preview.mov" class="project-video" muted loop playsinline></video>
+                        </div>
+                        <div class="card-content">
+                            <h3>K-FILMS</h3>
+                            <p class="text-gray">A movie platform featuring exclusively Kenyan content.</p>
+                            <div class="project-links">
+                                <a href="YOUR_LIVE_LINK_HERE" target="_blank" rel="noopener" class="btn-small">Live View</a>
+                                <a href="YOUR_GITHUB_LINK_HERE" target="_blank" rel="noopener" class="btn-small">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="project-img-wrapper">
+                            <img src="web page.png" alt="Project 2 Preview" class="project-img">
+                        </div>
+                        <div class="card-content">
+                            <h3>E-Commerce App</h3>
+                            <p class="text-gray">A full-stack store built with React and Node.</p>
+                            <div class="project-links">
+                                <a href="YOUR_LIVE_LINK_HERE" target="_blank" rel="noopener" class="btn-small">Live View</a>
+                                <a href="YOUR_GITHUB_LINK_HERE" target="_blank" rel="noopener" class="btn-small">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="project-img-wrapper">
+                            <img src="portfolio.png" alt="Project 3 Preview" class="project-img">
+                        </div>
+                        <div class="card-content">
+                            <h3>Portfolio</h3>
+                            <p class="text-gray">Personal portfolio showing my projects and comics.</p>
+                            <div class="project-links">
+                                <a href="YOUR_LIVE_LINK_HERE" target="_blank" rel="noopener" class="btn-small">Live View</a>
+                                <a href="YOUR_GITHUB_LINK_HERE" target="_blank" rel="noopener" class="btn-small">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="comics">
+        <div class="container animate-fade-in">
+            <h2 class="section-title text-green">My Comics</h2>
+            <div class="grid grid-cols-3 max-w-6xl mx-auto">
+                
+                <!-- Unpolished Business -->
+                <div class="comic-card group">
+                    <div class="img-wrapper">
+                        <img src="unpolished business.png" alt="Unpolished Business">
+                    </div>
+                    <div class="comic-content">
+                        <h3 class="comic-title">Unpolished Business</h3>
+                        <p class="text-gray text-sm mb-2">Three genius campus students in a thrilling adventure...</p>
+                        <div class="comic-actions">
+                            <button class="btn-small read-script-btn">Read Script</button>
+                            <button class="btn-small watch-btn">Watch</button>
+                        </div>
+                        <div class="script-content" style="display: none;">
+                            <p>
+                                [SCENE START]<br><br>
+                                OK this my storyline of the film. A campus student comes across a USB along the way he picks it up and goes and checks it and he finds something boom the intro starts where there is a gang they are stressed that one of them betrayed them and took the USB and went with it to expose them but you see turns out the one with the USB is not the guy who betrayed them the one with it is the new guy who took it yesterday. Now the gang is stressed up and they want to seek revenge and same time look for it. The guy that took it had three friends genius in the campus and they started investigating the usn from scratch and as this continue there data gets hacked by the one who betrayed the gang since he was the only one who was a genius in the group and he ended up tracking the USB but the files can't be reached he blackmailed the gang and he was hiding as time goes by love still takes over campus is still campus my guy 😂🙌they fall in love they heartbreak each other and secrets starts to unfold at the end the details reach the lec and boom everything comes to light and at the end they are caught .in the scene I forget to say something the gang they participate in selling and using of drugs.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Highschool Highjinks -->
+                <div class="comic-card group">
+                    <div class="img-wrapper">
+                        <img src="highschoolhighjinks.png" alt="Highschool Highjinks">
+                    </div>
+                    <div class="comic-content">
+                        <h3 class="comic-title">Highschool Highjinks</h3>
+                        <p class="text-gray text-sm mb-2">The chaotic everyday lives and unexpected drama of high school...</p>
+                        <div class="comic-actions">
+                            <button class="btn-small read-script-btn">Read Script</button>
+                            <button class="btn-small watch-btn">Watch</button>
+                        </div>
+                        <div class="script-content" style="display: none;">
+                            <p>
+                                [SCENE START]<br><br>
+                                INT. SCHOOL HALLWAY - MORNING<br><br>
+                                The bell rings. Lockers slam. A group of friends rushes to class...(still in making)
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tangled to the Ground -->
+                <div class="comic-card group">
+                    <div class="img-wrapper">
+                        <img src="tangled to the ground.png" alt="Tangled to the Ground">
+                    </div>
+                    <div class="comic-content">
+                        <h3 class="comic-title">Tangled to the Ground</h3>
+                        <p class="text-gray text-sm mb-2">The art of peoples life way of living ...</p>
+                        <div class="comic-actions">
+                            <button class="btn-small read-script-btn">Read Script</button>
+                            <button class="btn-small watch-btn">Watch</button>
+                        </div>
+                        <div class="script-content" style="display: none;">
+                            <!-- I've truncated the script here to save space in this response, 
+                                 PASTE YOUR FULL 2000+ WORD SCRIPT HERE -->
+                            <p>
+                                [SCENE START]<br><br>
+                                EXT. CITY STREET - NIGHT<br><br>
+                                Logline: A boy succeeds in love and struggles in his studies and ends up achieving his dreams at the end.<br><br>
+                                TOPICS<br>1. Love<br>2. Betryal<br>3. Drama<br>4. Comedy<br>5. Friendship<br>6. Action<br><br>
+                                SCENE 1<br>INT:AT NIMRUN’S HOUSE, AFTERNOON<br>
+                                Nimrun (v.o)<br>Why is life like this it feels like a heavy load you never signed up to carry...<br>
+                                still in making......
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-darker">
+        <div class="container animate-fade-in">
+            <h2 class="section-title text-green">Contact Me</h2>
+          <form action="https://formspree.io/f/mqenakkp" method="POST" class="contact-form max-w-xl mx-auto">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="_replyto" placeholder="Your Email" required>
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+</form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© <span id="year"></span> Luca Juma. All rights reserved.</p>
+    </footer>
+
+    <!-- SCRIPT READING MODAL OVERLAY -->
+    <div id="script-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modal-title" class="text-green mb-2"></h2>
+            <div id="modal-body" class="modal-script-text"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
