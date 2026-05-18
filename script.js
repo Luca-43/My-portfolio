@@ -88,6 +88,41 @@ if(form) {
     });
 }
 
+// --- PROJECT CARDS CLICK HANDLERS ---
+document.addEventListener("DOMContentLoaded", () => {
+    const projectCards = document.querySelectorAll('.card');
+    
+    projectCards.forEach(card => {
+        // Make the card clickable to show a modal or expand
+        card.addEventListener('click', (e) => {
+            // Don't trigger if clicking on links
+            if (e.target.tagName === 'A') return;
+            
+            // Get project info
+            const projectTitle = card.querySelector('h3').textContent;
+            const projectDesc = card.querySelector('.text-gray').textContent;
+            const projectImg = card.querySelector('.project-img').src;
+            
+            // You can either:
+            // 1. Show a modal with project details
+            // 2. Open the Live View link
+            // 3. Show a larger preview
+            
+            // For now, alert the user that they clicked on the project
+            console.log(`Clicked on: ${projectTitle}`);
+            
+            // Example: Open Live View link if it's set (not YOUR_LIVE_LINK_HERE)
+            const liveLink = card.querySelector('.btn-small');
+            if (liveLink && !liveLink.href.includes('YOUR_LIVE_LINK_HERE')) {
+                liveLink.click();
+            }
+        });
+        
+        // Add hover effect styling
+        card.style.cursor = 'pointer';
+    });
+});
+
 // --- NEW MODAL LOGIC FOR COMICS ---
 document.addEventListener("DOMContentLoaded", () => {
     const comicCards = document.querySelectorAll('.comic-card');
@@ -135,6 +170,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
 });
+
 // --- UPGRADE 1: LIGHT/DARK MODE TOGGLE ---
 const themeBtn = document.getElementById('theme-btn');
 const body = document.body;
